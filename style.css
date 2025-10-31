@@ -1,0 +1,18 @@
+h1 {color: red;
+    margin-top: 1em;
+    padding-top: 1em;
+}
+
+h2 {color: green; }
+
+.vuosi {color: yellow; }
+
+body {font-family: 'Helvetice', 'Arial', sans-serif;}
+
+body {line-height: 1.5;
+      padding: 4em 1em; }
+body {
+     margin: 0 auto; 
+     max-width: 40em; 
+}
+
